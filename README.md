@@ -26,4 +26,7 @@ The app is not signed yet, so the system warns on first start.
   xattr -dr com.apple.quarantine "/Applications/Micro Workout.app"
   ```
 
-- **Windows:** in the SmartScreen dialog choose "More info", then "Run anyway".
+- **Windows:**
+  1. If Edge says the file "isn't commonly downloaded", open the three-dot menu next to the download and choose "Keep".
+  2. Run the setup file. In the blue "Windows protected your PC" dialog choose "More info", then "Run anyway".
+  3. After installing, start "Micro Workout" from the Start menu. Its icon is in the system tray at the bottom right; Windows may hide it behind the small "^" arrow.
