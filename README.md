@@ -14,6 +14,10 @@ This repository holds the installers only.
 | Linux, Fedora | [MicroWorkout-linux-x64.rpm](https://github.com/treib-haus/micro-workout-releases/releases/latest/download/MicroWorkout-linux-x64.rpm) |
 | Linux, AppImage | [MicroWorkout-linux-x64.AppImage](https://github.com/treib-haus/micro-workout-releases/releases/latest/download/MicroWorkout-linux-x64.AppImage) |
 
+New versions are currently built for macOS on Apple Silicon only. The other links above serve
+the newest release, which may not include every system; if a link fails, take the last build for
+your system from the releases page.
+
 All versions are on the [releases page](https://github.com/treib-haus/micro-workout-releases/releases).
 
 ## First start
